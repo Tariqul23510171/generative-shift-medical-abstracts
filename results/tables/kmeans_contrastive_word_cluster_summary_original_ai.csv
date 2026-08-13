@@ -1,0 +1,4 @@
+cluster_id,algorithm,total_words,ai_dominant_words,human_dominant_words,ai_ratio,top_terms
+0,kmeans_word_cluster,100,0,100,0.0,"important, used, different, using, discussed, problems, article, clinical medicine, health care, basic, discuss, main, order, basis, drug"
+1,kmeans_word_cluster,29,29,0,1.0,"leveraging, field, potential, gap, revolutionize, landscape, power, paradigm, shift, evolving, cutting edge, cutting, edge, novel, innovative"
+2,kmeans_word_cluster,71,71,0,1.0,"comprehensive, approach, healthcare, understanding, outcomes, effective, ultimately, integration, integrating, significant, patient, highlighting, patient outcomes, critical, clinicians"

@@ -1,0 +1,4 @@
+cluster_id,algorithm,total_words,ai_dominant_words,human_dominant_words,ai_ratio,top_terms
+0,hierarchical_word_cluster,77,75,2,0.974025974025974,"comprehensive, approach, healthcare, understanding, outcomes, effective, ultimately, integration, integrating, significant, patient, highlighting, patient outcomes, critical, potential"
+1,hierarchical_word_cluster,99,1,98,0.010101010101010102,"important, used, different, high, using, discussed, problems, article, clinical medicine, health care, basic, discuss, main, order, basis"
+2,hierarchical_word_cluster,24,24,0,1.0,"leveraging, field, gap, revolutionize, landscape, power, paradigm, shift, evolving, cutting edge, cutting, edge, poised, rapidly, way"

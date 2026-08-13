@@ -1,0 +1,11 @@
+nmf_topic_k10,ai_combined,human,shift_ai_minus_human,top_terms
+0,0.1037593984962406,0.0040100250626566416,0.09974937343358396,"healthcare, patient, outcomes, care, patient care, patient outcomes, approach, integration, effective, clinicians, ultimately, leveraging"
+1,0.16791979949874686,0.18947368421052632,-0.021553884711779464,"chinese, chinese medicine, traditional chinese, traditional, tcm, western, western medicine, efficacy, treatment, herbal, evaluation, study"
+2,0.14385964912280702,0.17343358395989975,-0.029573934837092725,"students, family, education, family medicine, training, medical, skills, internal medicine, teaching, internal, medical students, program"
+3,0.09523809523809523,0.13984962406015036,-0.04461152882205513,"evidence, evidence based, based medicine, based, ebm, practice, decision, making, decision making, clinical practice, clinical decision, guidelines"
+4,0.14035087719298245,0.14536340852130325,-0.005012531328320802,"precision, precision medicine, personalized, personalized medicine, genomic, genetic, cancer, treatment, molecular, data, disease, targeted"
+5,0.04360902255639098,0.05162907268170426,-0.008020050125313281,"regenerative, regenerative medicine, cell, stem, tissue, cells, stem cells, engineering, research, trials, stem cell, tissue engineering"
+6,0.0481203007518797,0.06516290726817042,-0.01704260651629072,"laboratory, laboratory medicine, clinical laboratory, chemistry, clinical chemistry, chemistry laboratory, pathology, laboratories, clinical pathology, training, european, tests"
+7,0.18696741854636592,0.12431077694235589,0.06265664160401004,"understanding, medical, clinical medicine, health, human, complex, scientific, nuanced, interplay, approach, research, role"
+8,0.03007518796992481,0.04360902255639098,-0.013533834586466169,"nuclear, nuclear medicine, imaging, ai, molecular imaging, artificial, artificial intelligence, intelligence, diagnostic, molecular, pet, radiopharmaceuticals"
+9,0.040100250626566414,0.06315789473684211,-0.023057644110275693,"emergency, emergency medicine, care, acute, practice emergency, physicians, emergency department, training, emergency physicians, intensive, intensive care, palliative"

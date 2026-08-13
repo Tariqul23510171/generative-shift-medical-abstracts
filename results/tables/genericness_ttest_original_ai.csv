@@ -1,0 +1,3 @@
+test,t_statistic,p_value,mean_difference_ai_minus_human
+paired_t_test_genericness_score_ai_vs_human,58.18189428679683,0.0,0.01530087619242587
+paired_t_test_generic_term_count_ai_vs_human,79.36290472887278,0.0,7.892230576441103

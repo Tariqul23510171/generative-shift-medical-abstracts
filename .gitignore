@@ -1,0 +1,41 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and operating-system metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and archive files
+*.tmp
+*.swp
+~$*
+*.zip
+
+# Untouched duplicate provenance archive; publish its README only.
+source_material/*
+!source_material/README.md
+
+# Large derived tables that repeat the full abstract text remain reproducible locally.
+results/tables/clean_paired_dataset.csv
+results/tables/long_format_*.csv
+results/tables/long_with_*.csv
+results/tables/genericness_per_document_*.csv
+results/tables/document_2d_coordinates_*.csv

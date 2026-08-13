@@ -1,0 +1,2 @@
+test,t_statistic,p_value,mean_difference_ai_minus_human
+paired_t_test_title_ai_vs_title_human,4.679721488559171,3.065769222025928e-06,0.0114949732050309

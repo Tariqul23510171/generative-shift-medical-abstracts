@@ -1,0 +1,201 @@
+term,kmeans_word_cluster,hierarchical_word_cluster,tfidf_difference_ai_minus_human,dominance
+comprehensive,2,0,0.020379372506404966,AI-dominant
+approach,2,0,0.019574163559950158,AI-dominant
+healthcare,2,0,0.018237309496125856,AI-dominant
+understanding,2,0,0.0160109118061391,AI-dominant
+outcomes,2,0,0.015950378887583393,AI-dominant
+effective,2,0,0.015129697765094917,AI-dominant
+ultimately,2,0,0.013869656185946658,AI-dominant
+leveraging,1,2,0.013556161759087469,AI-dominant
+field,1,2,0.013255253138289949,AI-dominant
+integration,2,0,0.013085537244076554,AI-dominant
+integrating,2,0,0.012857883535060906,AI-dominant
+significant,2,0,0.01271127189242174,AI-dominant
+patient,2,0,0.012571268467312612,AI-dominant
+highlighting,2,0,0.012498835311395772,AI-dominant
+patient outcomes,2,0,0.011861502877048073,AI-dominant
+critical,2,0,0.011560673353660402,AI-dominant
+potential,1,0,0.011383432224592009,AI-dominant
+clinicians,2,0,0.011344289328117848,AI-dominant
+need,2,0,0.011187457479164786,AI-dominant
+complex,2,0,0.010963144712107655,AI-dominant
+address,2,0,0.010890552783395936,AI-dominant
+enhancing,2,0,0.010864019325762087,AI-dominant
+treatment,2,0,0.010787042072706527,AI-dominant
+despite,2,0,0.010750055002907445,AI-dominant
+efficacy,2,0,0.010610492507951666,AI-dominant
+patient care,2,0,0.010336936537563995,AI-dominant
+importance,2,0,0.010136335881093826,AI-dominant
+leading,2,0,0.009882816438567733,AI-dominant
+gap,1,2,0.00986225139707068,AI-dominant
+nuanced,2,0,0.0097437470810146,AI-dominant
+revolutionize,1,2,0.009521593904911854,AI-dominant
+framework,2,0,0.009467721223416799,AI-dominant
+reveals,2,0,0.009398569861877244,AI-dominant
+professionals,2,0,0.009394284879335402,AI-dominant
+landscape,1,2,0.009296515119177427,AI-dominant
+power,1,2,0.00928722689980459,AI-dominant
+unique,2,0,0.00925460536134002,AI-dominant
+highlights,2,0,0.009061228186078055,AI-dominant
+care,2,0,0.008994211583728167,AI-dominant
+paradigm,1,2,0.008956676177662548,AI-dominant
+shift,1,2,0.00883055440289483,AI-dominant
+realm,2,0,0.008646275725106577,AI-dominant
+improved,2,0,0.008586264679354555,AI-dominant
+aims,2,0,0.008497340770021584,AI-dominant
+evolving,1,2,0.008380246118256426,AI-dominant
+addressing,2,0,0.008335260790806417,AI-dominant
+growing,2,0,0.008310158186628253,AI-dominant
+enhance,2,0,0.008259638913203419,AI-dominant
+cutting edge,1,2,0.008242325476700237,AI-dominant
+cutting,1,2,0.008242325476700237,AI-dominant
+edge,1,2,0.008217556483032839,AI-dominant
+complexities,2,0,0.008215219804707906,AI-dominant
+novel,1,0,0.008156919685555795,AI-dominant
+crucial,2,0,0.008130472320049927,AI-dominant
+study,2,0,0.00806720280990643,AI-dominant
+multifaceted,2,0,0.007946290903797434,AI-dominant
+interplay,2,0,0.007901115896002156,AI-dominant
+enhanced,2,0,0.007779846798934572,AI-dominant
+furthermore,2,0,0.007734222080089298,AI-dominant
+innovative,1,0,0.007734060583204111,AI-dominant
+poised,1,2,0.007599350488720559,AI-dominant
+healthcare professionals,2,0,0.0075951624833122434,AI-dominant
+role,2,0,0.00758244264258882,AI-dominant
+rapidly,1,2,0.00757511542938174,AI-dominant
+way,1,2,0.0075013387612779744,AI-dominant
+researchers,1,0,0.007495126214667062,AI-dominant
+benefits,2,0,0.007486347242049786,AI-dominant
+rapidly evolving,1,2,0.007434851028362789,AI-dominant
+ensuring,2,0,0.007399134438511028,AI-dominant
+comprehensive review,2,0,0.007394852595368111,AI-dominant
+incorporating,2,0,0.007252869199204354,AI-dominant
+improving,2,0,0.007225098724382846,AI-dominant
+insights,2,0,0.007177815291357744,AI-dominant
+informed,2,0,0.0071217348853561575,AI-dominant
+focus,2,0,0.007114959586569627,AI-dominant
+findings,2,0,0.007010728076766259,AI-dominant
+bridging,1,2,0.006993823602827817,AI-dominant
+deeper,2,0,0.006984832581675777,AI-dominant
+expertise,2,0,0.006983239848151614,AI-dominant
+healthcare providers,2,0,0.006918732896485391,AI-dominant
+targeted,1,2,0.006903783848454764,AI-dominant
+advancements,1,2,0.006878709825516915,AI-dominant
+principles,2,0,0.006827786016728089,AI-dominant
+enabling,1,2,0.006810496240398038,AI-dominant
+harnessing,1,2,0.006742403972775556,AI-dominant
+decision making,2,0,0.006710595062891788,AI-dominant
+intricate,2,0,0.006705213795307941,AI-dominant
+including,2,0,0.006699636350077509,AI-dominant
+holistic,2,0,0.006681601132092282,AI-dominant
+revolutionizing,1,2,0.0066668427164536005,AI-dominant
+offering,1,0,0.006542918979856845,AI-dominant
+approaches,2,0,0.00652041203378255,AI-dominant
+revolutionized,1,2,0.006497603618775325,AI-dominant
+pressing,2,0,0.00645498398967521,AI-dominant
+deeper understanding,2,0,0.006428297641970612,AI-dominant
+high,2,1,0.00632520520097748,AI-dominant
+bridging gap,1,2,0.006305258488066993,AI-dominant
+fostering,2,0,0.006290804851691255,AI-dominant
+practices,2,0,0.006242488056282351,AI-dominant
+nuanced understanding,2,0,0.006224984558253339,AI-dominant
+teaching,0,1,-0.0017278963884493305,Human-dominant
+reference,0,1,-0.0017289224950394547,Human-dominant
+second,0,1,-0.0017402244188900714,Human-dominant
+department,0,1,-0.0017516345052508413,Human-dominant
+internal medicine,0,1,-0.0017562339379518198,Human-dominant
+define,0,1,-0.0017589665505764879,Human-dominant
+ebm,0,0,-0.0017710593999674651,Human-dominant
+reviews,0,1,-0.0017795675518181868,Human-dominant
+carried,0,1,-0.001787825002666133,Human-dominant
+medicine important,0,1,-0.0017909517986686215,Human-dominant
+known,0,1,-0.001809026373748825,Human-dominant
+generally,0,1,-0.0018100560235259889,Human-dominant
+conclusion,0,1,-0.0018134599010419354,Human-dominant
+school,0,1,-0.0018152699672591443,Human-dominant
+little,0,1,-0.0018199950354413027,Human-dominant
+level,0,1,-0.0018235054087109592,Human-dominant
+view,0,1,-0.0018266886650374113,Human-dominant
+taken,0,1,-0.0018399776782685074,Human-dominant
+internal,0,1,-0.0018516884962343902,Human-dominant
+summarized,0,1,-0.0018718326020389184,Human-dominant
+special,0,1,-0.0018954527800900916,Human-dominant
+people,0,1,-0.0019547454500260146,Human-dominant
+national,0,1,-0.00200823339603361,Human-dominant
+purpose,0,1,-0.002008348707787326,Human-dominant
+called,0,1,-0.002018080603405924,Human-dominant
+clinical research,0,1,-0.002020596989908004,Human-dominant
+great,0,1,-0.0020613949070796885,Human-dominant
+chinese medicine,0,1,-0.002067998239639539,Human-dominant
+group,0,1,-0.0020916962834170625,Human-dominant
+selected,0,1,-0.0021052282968894043,Human-dominant
+help,0,1,-0.002141392593261652,Human-dominant
+given,0,1,-0.0021470612166864574,Human-dominant
+regarding,0,1,-0.0021533197779940306,Human-dominant
+university,0,1,-0.0021734230653078206,Human-dominant
+determine,0,1,-0.0021845666236830095,Human-dominant
+laboratory,0,1,-0.002227806607007058,Human-dominant
+defined,0,1,-0.0022518598822525906,Human-dominant
+obtained,0,1,-0.002265924703315183,Human-dominant
+possible,0,1,-0.002275376649343243,Human-dominant
+performed,0,1,-0.0023046777638983415,Human-dominant
+information,0,1,-0.0023117586283664462,Human-dominant
+clinical application,0,1,-0.002342023499097224,Human-dominant
+time,0,1,-0.0023672994426875383,Human-dominant
+analyzed,0,1,-0.0023745793381013216,Human-dominant
+course,0,1,-0.0023916862568020983,Human-dominant
+difficult,0,1,-0.0024382348693615546,Human-dominant
+currently,0,1,-0.002445290919064283,Human-dominant
+major,0,1,-0.002447407860207086,Human-dominant
+does,0,1,-0.0024555685523073066,Human-dominant
+benefit,0,1,-0.0024638632243519976,Human-dominant
+include,0,1,-0.0024757022989255403,Human-dominant
+particular,0,1,-0.002558363979654212,Human-dominant
+examples,0,1,-0.0025739572719510207,Human-dominant
+based medicine,0,0,-0.0026200671581747877,Human-dominant
+science,0,1,-0.0026249986922328846,Human-dominant
+example,0,1,-0.002641439491964775,Human-dominant
+common,0,1,-0.0026680937107273336,Human-dominant
+method,0,1,-0.002684215846399699,Human-dominant
+useful,0,1,-0.002790443583720553,Human-dominant
+variety,0,1,-0.0028310962412073726,Human-dominant
+mainly,0,1,-0.002875881127828969,Human-dominant
+considered,0,1,-0.002899518790808348,Human-dominant
+published,0,1,-0.002913058163210124,Human-dominant
+number,0,1,-0.0029143085939946625,Human-dominant
+effect,0,1,-0.0029246399597647773,Human-dominant
+use,0,1,-0.0029699870660691435,Human-dominant
+finally,0,1,-0.002976357656650578,Human-dominant
+chinese,0,1,-0.002996575148484339,Human-dominant
+included,0,1,-0.0030511076976559915,Human-dominant
+good,0,1,-0.0030520072430719482,Human-dominant
+drugs,0,1,-0.003062586179143867,Human-dominant
+appropriate,0,1,-0.003166098638080146,Human-dominant
+addition,0,1,-0.003254857114855205,Human-dominant
+available,0,1,-0.0033924901081919586,Human-dominant
+discusses,0,1,-0.003398011463817799,Human-dominant
+reviewed,0,1,-0.0034001167373118946,Human-dominant
+recently,0,1,-0.0034245905747841325,Human-dominant
+present,0,1,-0.0034307633455368317,Human-dominant
+describes,0,1,-0.0036130487993882377,Human-dominant
+general,0,1,-0.003678032768984848,Human-dominant
+especially,0,1,-0.0036818283731963894,Human-dominant
+described,0,1,-0.0036978939204965946,Human-dominant
+years,0,1,-0.003700136040037833,Human-dominant
+related,0,1,-0.003719595653036532,Human-dominant
+according,0,1,-0.004036985268510912,Human-dominant
+drug,0,1,-0.004038455871819916,Human-dominant
+basis,0,1,-0.004087462441106341,Human-dominant
+order,0,1,-0.00416500354790101,Human-dominant
+main,0,1,-0.004376695456089489,Human-dominant
+discuss,0,1,-0.004523530199665214,Human-dominant
+basic,0,1,-0.004563891178837517,Human-dominant
+health care,0,1,-0.004601337048658822,Human-dominant
+clinical medicine,0,1,-0.004716663209370597,Human-dominant
+article,0,1,-0.00504121652033794,Human-dominant
+problems,0,1,-0.00505759852897071,Human-dominant
+discussed,0,1,-0.005210300845016447,Human-dominant
+using,0,1,-0.005212249058274168,Human-dominant
+different,0,1,-0.006461609341127666,Human-dominant
+used,0,1,-0.008356546553452743,Human-dominant
+important,0,1,-0.009106379297216156,Human-dominant

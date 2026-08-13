@@ -1,0 +1,34 @@
+
+RESULT INTERPRETATION DRAFT
+
+Dataset:
+The cleaned dataset contains 1995 paired medical paper records.
+The mean word count of human abstracts is 152.35, while the mean word count of AI-combined abstracts is 402.00.
+Because AI-combined abstracts are longer by construction, a length-controlled AI version was also created by truncating each AI-combined abstract to the word count of its paired human abstract.
+
+Contrastive TF-IDF:
+The most AI-combined distinctive terms include: comprehensive, approach, healthcare, understanding, outcomes, effective, ultimately, leveraging, field, integration.
+The most human-distinctive terms include: important, used, different, using, discussed, problems, article, clinical medicine, health care, basic.
+
+Length-Controlled Contrastive TF-IDF:
+After length control, the most AI-distinctive terms include: comprehensive, approach, healthcare, leveraging, understanding, integration, field, significant, effective, integrating.
+The most human-distinctive terms include: important, used, article, different, using, clinical medicine, problems, use, basic, discussed.
+
+Genericness:
+The mean genericness score of human abstracts is 0.0073, while the mean genericness score of AI-combined abstracts is 0.0226.
+After length control, the mean genericness score of human abstracts is 0.0073, while the mean genericness score of length-controlled AI abstracts is 0.0219.
+
+Title Similarity:
+The mean title-human similarity is 0.2527, while the mean title-AI-combined similarity is 0.2642.
+After length control, the mean title-human similarity is 0.2705, while the mean title-AI similarity is 0.2822.
+
+Topic Modeling:
+NMF topic modeling was used to identify topic prevalence shifts between human and AI-combined corpora.
+Topics with positive AI-human shifts indicate AI-amplified topics, while negative shifts indicate topics more common in human abstracts.
+
+Clustering:
+KMeans document clustering was used as an exploratory baseline.
+If silhouette scores are low, clustering should be presented as supporting evidence rather than the main finding.
+
+Main Conclusion:
+The Python-only contrastive mining workflow shows whether multi-generator, title-based AI-combined medical abstracts differ from human abstracts in vocabulary, topic prevalence, genericness, and title dependence.

@@ -1,0 +1,20 @@
+{
+    "lowercase": true,
+    "stop_words": "english",
+    "ngram_range": [
+        1,
+        2
+    ],
+    "min_df": 5,
+    "max_df": 0.8,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "original_shape": [
+        3990,
+        21159
+    ],
+    "length_controlled_shape": [
+        3990,
+        12822
+    ]
+}
